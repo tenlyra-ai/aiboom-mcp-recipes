@@ -5,6 +5,7 @@
 Connect **Claude Desktop**, **Claude Code**, **Cursor**, **ChatGPT**, or **Codex** to [aiboom.ai](https://aiboom.ai) over the Model Context Protocol (MCP) and generate videos, images, and music directly from your agent workflow.
 
 - **Glama MCP Listing:** [glama.ai/mcp/connectors/ai.aiboom/aiboom](https://glama.ai/mcp/connectors/ai.aiboom/aiboom) — browse tools, inspect endpoint status, or test online in [MCP Inspector](https://glama.ai/mcp/inspector).
+- **Open-Source Local Studio (MIT):** [tenlyra-ai/aiboom-studio](https://github.com/tenlyra-ai/aiboom-studio) — run `npx aiboom-studio` for a zero-dependency local web studio (`127.0.0.1:4310`) covering all 56+ media models over `aiboom.ai/mcp` plus open BYOK support.
 
 - **Studio catalog:** 67 models total — **56 media models** (28 video: Vivix W1.2, MAGI-2, Kling 4.0, Seedance 2.5, HappyWan, Veo 3.1 Lite, Wan 3.0; 27 image: Nano Banana 3, Nano Banana Pro, Seedream 5.5, FLUX 3.1, GPT Image 1.5; 1 music: Suno V6) + **11 Agent chat models** (plus Seed Audio 1.5 re-dubbing, ElevenLabs v3 voice-over, and 4K image upscale).
 - **Balance protection:** every paid generation requires calling `quote` first to obtain a signed 10-minute `quoteToken`. Always show the credit quote to the human and get explicit confirmation before calling `start`.
