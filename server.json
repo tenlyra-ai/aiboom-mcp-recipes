@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tenlyra-ai/aiboom",
+  "title": "aiboom AI Studio",
+  "description": "Generate AI videos, 2K/4K photos, 4K upscales & Suno V6 music across 67 live models via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aiboom.ai",
+  "repository": {
+    "url": "https://github.com/tenlyra-ai/aiboom-mcp-recipes",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiboom.ai/mcp"
+    }
+  ]
+}
